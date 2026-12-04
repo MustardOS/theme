@@ -1,62 +1,74 @@
-name: muOS Complete Archive Manager Theme Releases
+name: MustardOS Theme Releases
 
 on:
   push:
     branches: ["main"]
   workflow_dispatch:
-    
-concurrency: 
+
+concurrency:
   group: release
+  cancel-in-progress: false
+
+env:
+  # One release per MustardOS version. Devices fetch theme_data.json and every theme through
+  # releases/latest/download, so the newest release must stay marked as latest.
+  RELEASE_TAG: 2612_Supernova_Latest
+  RELEASE_TITLE: 2612 Supernova Themes Latest
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: write
-      repository-projects: write
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
-# Create theme archives here! Zipping everything together and creating a complete theme archive.
-      - name: Zip Legacy directories
+
+      # Each archive is named the way GitHub stores release assets (anything outside letters, digits and ._+-
+      # becomes a dot, with no repeats), so the names match the URLs in docs/theme_data.json.
+      - name: Archive themes
         run: |
-          mkdir -p /tmp/release
+          mkdir -p release
           for dir in current/*/; do
             [ -d "$dir" ] || continue
-            zip_name=$(basename "$dir")
-            zip_path="/tmp/release/${zip_name}.muxthm"
-            echo "Zipping contents of $dir into $zip_path"
-            
-            (cd "$dir" && zip -qq -r "$zip_path" ./*)
+            name=$(basename "$dir" | sed -E 's/[^A-Za-z0-9._+-]+/./g; s/\.+/./g; s/^\.//; s/\.$//')
+            (cd "$dir" && zip -qq -r "$GITHUB_WORKSPACE/release/$name.muxthm" .)
           done
-          
-# Create the archive!          
-      - name: List archives
-        run: |
-          ls -1 /tmp/release
-          
-      - name: Update Current Release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          STATIC_TAG="2606.0_Andromeda_Latest"
+          cp docs/theme_data.json docs/theme_catalogue.muxzip release/
+          echo "THEME_COUNT=$(ls release/*.muxthm | wc -l)" >>"$GITHUB_ENV"
 
-          # 1. If the static release exists, delete it to clear out the old commit reference
-          if gh release view "$STATIC_TAG" >/dev/null 2>&1; then
-            echo "Deleting old static release to update commit target..."
-            gh release delete "$STATIC_TAG" --cleanup-tag --yes
+      - name: Check the theme data
+        run: |
+          python3 - <<'EOF'
+          import json, os, sys
+          themes = json.load(open("docs/theme_data.json"))
+          missing = [t["name"] for t in themes if not os.path.exists("release/" + t["url"].rsplit("/", 1)[1])]
+          if missing:
+              sys.exit("theme_data.json names themes with no archive: " + ", ".join(missing))
+          print(f"{len(themes)} themes in theme_data.json, all archived")
+          EOF
+
+      # Updated in place, so the download links never go missing while a release is being replaced.
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            git tag -f "$RELEASE_TAG" "$GITHUB_SHA"
+            git push -f origin "refs/tags/$RELEASE_TAG"
+            gh release upload "$RELEASE_TAG" release/* --clobber
+            gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | while IFS= read -r asset; do
+              [ -e "release/$asset" ] || gh release delete-asset "$RELEASE_TAG" "$asset" --yes
+            done
+            gh release edit "$RELEASE_TAG" --title "$RELEASE_TITLE" --latest
+          else
+            gh release create "$RELEASE_TAG" release/* --target "$GITHUB_SHA" --title "$RELEASE_TITLE" --latest
           fi
 
-          # 2. Create a brand new static release directly on the newest commit hash
-          echo "Recreating static release on commit $GITHUB_SHA..."
-          gh release create "$STATIC_TAG" \
-            --target "$GITHUB_SHA" \
-            --title "2606.0 Andromeda Themes Latest" \
-            /tmp/release/*.muxthm docs/theme_data.json docs/theme_catalogue.muxzip
-
-      - name: Release Info
-        id: info
+      - name: Summary
         run: |
-          echo "Published themes: ${{steps.date.outputs.date}} to: https://github.com/${{ steps.env.outputs.RELEASE_ORG}}/${{ steps.env.outputs.RELEASE_REPO}}"
-          
+          {
+            echo "Published $THEME_COUNT themes to $RELEASE_TAG at commit $GITHUB_SHA"
+            echo
+            echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$RELEASE_TAG"
+          } >>"$GITHUB_STEP_SUMMARY"
