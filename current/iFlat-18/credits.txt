@@ -1,0 +1,5 @@
+by: SNOW
+Theme: iFlat 18 — Apple iOS 18 Dark Flat Minimalism
+Target: Trimui Brick Pro (1024x768) · muOS 2508+
+Base Font & Grid Frame: MustardOS-Grid
+Color System: Apple HIG Dark + Material Palette
