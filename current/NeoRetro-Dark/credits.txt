@@ -1,0 +1,4 @@
+by: Websanya
+NeoRetro Dark v1.2.1 by Websanya (https://github.com/websanya/muos-neoretro)
+Multi-resolution showcase theme for muOS 2606.0 Andromeda+ (640x480, 720x480, 720x720, 1024x768, 1280x720).
+Fonts: IBM Plex Sans (IBM Corp.) & JetBrains Mono (JetBrains s.r.o.) under SIL OFL 1.1 (see OFL.txt).

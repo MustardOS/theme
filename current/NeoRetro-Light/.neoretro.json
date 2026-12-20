@@ -1,0 +1,16 @@
+{
+  "brand": "NeoRetro",
+  "name": "NeoRetro Light",
+  "variant": "light",
+  "version": "1.2.1",
+  "muos_target": "2606.0_ANDROMEDA",
+  "resolutions": [
+    "640x480",
+    "720x480",
+    "720x720",
+    "1024x768",
+    "1280x720"
+  ],
+  "author": "Websanya",
+  "repo": "https://github.com/websanya/muos-neoretro"
+}
