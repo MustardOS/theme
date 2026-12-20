@@ -1,0 +1,3 @@
+by: Sandfox91
+Alternatives: Standard (violet / pink neon on a starry sky), Matrix Green, Crimson Pulse
+Fonts, glyphs and sounds fall back to muOS defaults, except navigate.wav.
