@@ -136,6 +136,7 @@ const primaryColors = {
     RG35XX: '#243e36',
     RG40XX: '#9e778f',
     RGCUBEXX: '#870058',
+    RGVITAPRO: '#5b8c5a',
     TrimUIBrick: '#F25F5C',
     TrimUISmartPro: '#243e36',
 };
