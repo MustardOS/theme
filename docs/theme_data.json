@@ -1,7 +1,7 @@
 [
   {
     "name": "1bit",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/1bit.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/1bit.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -14,7 +14,7 @@
   },
   {
     "name": "Analogue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Analogue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Analogue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -27,7 +27,7 @@
   },
   {
     "name": "Analogue-Arimo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Analogue-Arimo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Analogue-Arimo.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -40,7 +40,7 @@
   },
   {
     "name": "Arctic Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Arctic.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Arctic.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -53,7 +53,7 @@
   },
   {
     "name": "Art Book Next v1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Art.Book.Next.v1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Art.Book.Next.v1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -66,7 +66,7 @@
   },
   {
     "name": "Art Book Next v1 Chs",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Art.Book.Next.v1.Chs.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Art.Book.Next.v1.Chs.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -79,7 +79,7 @@
   },
   {
     "name": "Art Book Next v2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Art.Book.Next.v2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Art.Book.Next.v2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -92,7 +92,7 @@
   },
   {
     "name": "ArtBookNextV3",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/ArtBookNextV3.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/ArtBookNextV3.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -105,7 +105,7 @@
   },
   {
     "name": "ArtBookNextV3_PTBR",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/ArtBookNextV3_PTBR.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/ArtBookNextV3_PTBR.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -118,7 +118,7 @@
   },
   {
     "name": "Aurora",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Aurora.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Aurora.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -131,7 +131,7 @@
   },
   {
     "name": "Bad Piggies",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Bad.Piggies.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Bad.Piggies.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -144,7 +144,7 @@
   },
   {
     "name": "Beans - Wonderland",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Beans.-.Wonderland.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Beans.-.Wonderland.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -157,7 +157,7 @@
   },
   {
     "name": "Beanz",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Beanz.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Beanz.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -170,7 +170,7 @@
   },
   {
     "name": "BigBrogrammer",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/BigBrogrammer.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/BigBrogrammer.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -183,7 +183,7 @@
   },
   {
     "name": "Birds - Orioles x Sakura",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Birds.-.Orioles.x.Sakura.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Birds.-.Orioles.x.Sakura.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -196,7 +196,7 @@
   },
   {
     "name": "Blade",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Blade.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Blade.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -209,7 +209,7 @@
   },
   {
     "name": "Blue.Archive.-.Arona",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Blue.Archive.-.Arona.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Blue.Archive.-.Arona.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -222,7 +222,7 @@
   },
   {
     "name": "Brogrammer-DejaVu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Brogrammer-DejaVu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Brogrammer-DejaVu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -235,7 +235,7 @@
   },
   {
     "name": "C64",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/C64.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/C64.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -248,7 +248,7 @@
   },
   {
     "name": "Candy",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Candy.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Candy.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -261,7 +261,7 @@
   },
   {
     "name": "CatOs",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOs.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOs.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -274,7 +274,7 @@
   },
   {
     "name": "CatOS - Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -287,7 +287,7 @@
   },
   {
     "name": "CatOS - Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -300,7 +300,7 @@
   },
   {
     "name": "CatOS - Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -313,7 +313,7 @@
   },
   {
     "name": "CatOS - Indigo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Indigo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Indigo.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -326,7 +326,7 @@
   },
   {
     "name": "CatOS - Orange",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Orange.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Orange.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -339,7 +339,7 @@
   },
   {
     "name": "CatOS - Red",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Red.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Red.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -352,7 +352,7 @@
   },
   {
     "name": "CatOS - ROYGBIV",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.ROYGBIV.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.ROYGBIV.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -365,7 +365,7 @@
   },
   {
     "name": "CatOS - Violet",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Violet.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Violet.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -378,7 +378,7 @@
   },
   {
     "name": "CatOS - White",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.White.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.White.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -391,7 +391,7 @@
   },
   {
     "name": "CatOS - Yellow",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOS.-.Yellow.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOS.-.Yellow.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -404,7 +404,7 @@
   },
   {
     "name": "CatOsGreen",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOsGreen.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOsGreen.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -417,7 +417,7 @@
   },
   {
     "name": "CatOsPink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CatOsPink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CatOsPink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -430,7 +430,7 @@
   },
   {
     "name": "Catppuccin Frappe",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Catppuccin.Frappe.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Catppuccin.Frappe.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -443,7 +443,7 @@
   },
   {
     "name": "CC-29",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CC-29.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CC-29.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -456,7 +456,7 @@
   },
   {
     "name": "Cheers",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Cheers.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Cheers.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -469,7 +469,7 @@
   },
   {
     "name": "Coffee Time",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Coffee.Time.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Coffee.Time.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -482,7 +482,7 @@
   },
   {
     "name": "Cosy",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Cosy.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Cosy.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -495,7 +495,7 @@
   },
   {
     "name": "Custom muOS Banana - Console",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Custom.muOS.Banana.-.Console.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Custom.muOS.Banana.-.Console.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -508,7 +508,7 @@
   },
   {
     "name": "Custom muOS Banana - Forest",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Custom.muOS.Banana.-.Forest.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Custom.muOS.Banana.-.Forest.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -521,7 +521,7 @@
   },
   {
     "name": "Custom muOS Banana - Game",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Custom.muOS.Banana.-.Game.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Custom.muOS.Banana.-.Game.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -534,7 +534,7 @@
   },
   {
     "name": "Custom muOS Banana - Halloween",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Custom.muOS.Banana.-.Halloween.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Custom.muOS.Banana.-.Halloween.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -547,7 +547,7 @@
   },
   {
     "name": "Custom2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Custom2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Custom2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -560,7 +560,7 @@
   },
   {
     "name": "CyberMU",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/CyberMU.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/CyberMU.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -573,7 +573,7 @@
   },
   {
     "name": "Cyberpunk Neon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Cyberpunk.Neon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Cyberpunk.Neon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -586,7 +586,7 @@
   },
   {
     "name": "deadpool-by-ryx",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/deadpool-by-ryx.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/deadpool-by-ryx.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -599,7 +599,7 @@
   },
   {
     "name": "Def not SFC - Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Def.not.SFC.-.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Def.not.SFC.-.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -612,7 +612,7 @@
   },
   {
     "name": "Def not SNES",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Def.not.SNES.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Def.not.SNES.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -625,7 +625,7 @@
   },
   {
     "name": "Disk Sys",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Disk.Sys.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Disk.Sys.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -638,7 +638,7 @@
   },
   {
     "name": "Dot Matrix - Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dot.Matrix.-.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dot.Matrix.-.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -651,7 +651,7 @@
   },
   {
     "name": "Dot Matrix - Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dot.Matrix.-.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dot.Matrix.-.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -664,7 +664,7 @@
   },
   {
     "name": "Dot Matrix - Mustard",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dot.Matrix.-.Mustard.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dot.Matrix.-.Mustard.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -677,7 +677,7 @@
   },
   {
     "name": "Dot Matrix - Pink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dot.Matrix.-.Pink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dot.Matrix.-.Pink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -690,7 +690,7 @@
   },
   {
     "name": "DOTT",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/DOTT.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/DOTT.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -703,7 +703,7 @@
   },
   {
     "name": "Dracula",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dracula.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dracula.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -716,7 +716,7 @@
   },
   {
     "name": "Dragon Ball Daima",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dragon.Ball.Daima.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dragon.Ball.Daima.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -729,7 +729,7 @@
   },
   {
     "name": "Dreamcast Themecast",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Dreamcast.Themecast.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Dreamcast.Themecast.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -742,7 +742,7 @@
   },
   {
     "name": "dsOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/dsOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/dsOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -755,7 +755,7 @@
   },
   {
     "name": "DWBH - GB",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/DWBH.-.GB.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/DWBH.-.GB.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -768,7 +768,7 @@
   },
   {
     "name": "Eagle Union",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Eagle.Union.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Eagle.Union.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -781,7 +781,7 @@
   },
   {
     "name": "Echoes of Wisdom",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Echoes.of.Wisdom.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Echoes.of.Wisdom.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -794,7 +794,7 @@
   },
   {
     "name": "EggOs",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/EggOs.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/EggOs.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -807,7 +807,7 @@
   },
   {
     "name": "EmulationStation",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/EmulationStation.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/EmulationStation.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -820,7 +820,7 @@
   },
   {
     "name": "Epic Noir",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Epic.Noir.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Epic.Noir.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -833,7 +833,7 @@
   },
   {
     "name": "Epic White",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Epic.White.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Epic.White.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -846,7 +846,7 @@
   },
   {
     "name": "EZF Cobalt",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/EZF.Cobalt.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/EZF.Cobalt.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -859,7 +859,7 @@
   },
   {
     "name": "Fallout 3",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fallout.3.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fallout.3.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -872,7 +872,7 @@
   },
   {
     "name": "Fallout Caution",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fallout.Caution.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fallout.Caution.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -885,7 +885,7 @@
   },
   {
     "name": "Faux Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Faux.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Faux.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -898,7 +898,7 @@
   },
   {
     "name": "FFos",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/FFos.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/FFos.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -911,7 +911,7 @@
   },
   {
     "name": "FINAL MUSTARD VII",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/FINAL.MUSTARD.VII.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/FINAL.MUSTARD.VII.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -924,7 +924,7 @@
   },
   {
     "name": "Fluent Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fluent.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fluent.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -937,7 +937,7 @@
   },
   {
     "name": "Fluent Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fluent.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fluent.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -950,7 +950,7 @@
   },
   {
     "name": "Fluent Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fluent.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fluent.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -963,7 +963,7 @@
   },
   {
     "name": "Fluent Mustard",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fluent.Mustard.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fluent.Mustard.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -976,7 +976,7 @@
   },
   {
     "name": "Fluent Purple",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Fluent.Purple.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Fluent.Purple.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -989,7 +989,7 @@
   },
   {
     "name": "FlyOne",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/FlyOne.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/FlyOne.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1002,7 +1002,7 @@
   },
   {
     "name": "FrutigerAnime",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/FrutigerAnime.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/FrutigerAnime.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1015,7 +1015,7 @@
   },
   {
     "name": "GamePal - LCDLight",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.LCDLight.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.LCDLight.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1028,7 +1028,7 @@
   },
   {
     "name": "GamePal - LCDNight",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.LCDNight.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.LCDNight.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1041,7 +1041,7 @@
   },
   {
     "name": "GamePal - Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1054,7 +1054,7 @@
   },
   {
     "name": "GamePal - Night",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.Night.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.Night.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1067,7 +1067,7 @@
   },
   {
     "name": "GamePal - SnesLight",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.SnesLight.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.SnesLight.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1080,7 +1080,7 @@
   },
   {
     "name": "GamePal - SnesNight",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.SnesNight.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.SnesNight.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1093,7 +1093,7 @@
   },
   {
     "name": "GamePal - Sober",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.Sober.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.Sober.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1106,7 +1106,7 @@
   },
   {
     "name": "GamePal - Sober Horizontal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.-.Sober.Horizontal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.-.Sober.Horizontal.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1119,7 +1119,7 @@
   },
   {
     "name": "GamePal Night - K. Torden",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GamePal.Night.-.K.Torden.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GamePal.Night.-.K.Torden.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1132,7 +1132,7 @@
   },
   {
     "name": "GarstardOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GarstardOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GarstardOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1145,7 +1145,7 @@
   },
   {
     "name": "GarstardOS - Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GarstardOS.-.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GarstardOS.-.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1158,7 +1158,7 @@
   },
   {
     "name": "GB Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GB.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GB.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1171,7 +1171,7 @@
   },
   {
     "name": "GB Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GB.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GB.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1184,7 +1184,7 @@
   },
   {
     "name": "GbOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1197,7 +1197,7 @@
   },
   {
     "name": "GbOS Color - Amber",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Amber.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Amber.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1210,7 +1210,7 @@
   },
   {
     "name": "GbOS Color - Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1223,7 +1223,7 @@
   },
   {
     "name": "GbOS Color - Diamond",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Diamond.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Diamond.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1236,7 +1236,7 @@
   },
   {
     "name": "GbOS Color - DMG",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.DMG.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.DMG.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1249,7 +1249,7 @@
   },
   {
     "name": "GbOS Color - Obsidian",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Obsidian.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Obsidian.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1262,7 +1262,7 @@
   },
   {
     "name": "GbOS Color - Ruby",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Ruby.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Ruby.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1275,7 +1275,7 @@
   },
   {
     "name": "GbOS Color - Sapphire",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.Sapphire.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.Sapphire.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1288,7 +1288,7 @@
   },
   {
     "name": "GbOS Color - White",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Color.-.White.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Color.-.White.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1301,7 +1301,7 @@
   },
   {
     "name": "GbOS Grid Mod",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Grid.Mod.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Grid.Mod.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1314,7 +1314,7 @@
   },
   {
     "name": "GbOS Minimal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GbOS.Minimal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GbOS.Minimal.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1327,7 +1327,7 @@
   },
   {
     "name": "Genki Denki GOGOGO",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Genki.Denki.GOGOGO.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Genki.Denki.GOGOGO.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1340,7 +1340,7 @@
   },
   {
     "name": "GenshinImpact",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/GenshinImpact.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/GenshinImpact.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1353,7 +1353,7 @@
   },
   {
     "name": "Gintama Animated",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Gintama.Animated.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Gintama.Animated.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1366,7 +1366,7 @@
   },
   {
     "name": "Glass V1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Glass.V1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Glass.V1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1379,7 +1379,7 @@
   },
   {
     "name": "Golden Sun",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Golden.Sun.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Golden.Sun.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1392,7 +1392,7 @@
   },
   {
     "name": "Gruvbox Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Gruvbox.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Gruvbox.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1405,7 +1405,7 @@
   },
   {
     "name": "Gruvbox Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Gruvbox.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Gruvbox.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1418,7 +1418,7 @@
   },
   {
     "name": "Hatsune Miku",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hatsune.Miku.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hatsune.Miku.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -1431,7 +1431,7 @@
   },
   {
     "name": "Haze",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Haze.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Haze.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1444,7 +1444,7 @@
   },
   {
     "name": "Haze Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Haze.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Haze.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1457,7 +1457,7 @@
   },
   {
     "name": "Hello Kitty",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hello.Kitty.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hello.Kitty.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1470,7 +1470,7 @@
   },
   {
     "name": "High Contrast",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/High.Contrast.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/High.Contrast.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1483,7 +1483,7 @@
   },
   {
     "name": "HoennOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/HoennOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/HoennOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1496,7 +1496,7 @@
   },
   {
     "name": "Hololive - Airani Iofifteen",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Airani.Iofifteen.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Airani.Iofifteen.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1509,7 +1509,7 @@
   },
   {
     "name": "Hololive - Amelia Watson",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Amelia.Watson.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Amelia.Watson.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1522,7 +1522,7 @@
   },
   {
     "name": "Hololive - Anya Melfissa",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Anya.Melfissa.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Anya.Melfissa.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1535,7 +1535,7 @@
   },
   {
     "name": "Hololive - Ayunda Risu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Ayunda.Risu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Ayunda.Risu.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1548,7 +1548,7 @@
   },
   {
     "name": "Hololive - Cecilia Immergreen",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Cecilia.Immergreen.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Cecilia.Immergreen.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1561,7 +1561,7 @@
   },
   {
     "name": "Hololive - Ceres Fauna",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Ceres.Fauna.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Ceres.Fauna.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1574,7 +1574,7 @@
   },
   {
     "name": "Hololive - Elizabeth Rose Bloodflame",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Elizabeth.Rose.Bloodflame.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Elizabeth.Rose.Bloodflame.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1587,7 +1587,7 @@
   },
   {
     "name": "Hololive - FuwaMoco",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.FuwaMoco.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.FuwaMoco.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1600,7 +1600,7 @@
   },
   {
     "name": "Hololive - Gawr Gura",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Gawr.Gura.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Gawr.Gura.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1613,7 +1613,7 @@
   },
   {
     "name": "Hololive - Gigi Murin",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Gigi.Murin.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Gigi.Murin.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1626,7 +1626,7 @@
   },
   {
     "name": "Hololive - Hakos Baelz",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Hakos.Baelz.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Hakos.Baelz.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1639,7 +1639,7 @@
   },
   {
     "name": "Hololive - IRyS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.IRyS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.IRyS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1652,7 +1652,7 @@
   },
   {
     "name": "Hololive - Kaela Kovalskia",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Kaela.Kovalskia.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Kaela.Kovalskia.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1665,7 +1665,7 @@
   },
   {
     "name": "Hololive - Kobo Kanaeru",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Kobo.Kanaeru.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Kobo.Kanaeru.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1678,7 +1678,7 @@
   },
   {
     "name": "Hololive - Koseki Bijou",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Koseki.Bijou.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Koseki.Bijou.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1691,7 +1691,7 @@
   },
   {
     "name": "Hololive - Kureiji Ollie",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Kureiji.Ollie.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Kureiji.Ollie.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1704,7 +1704,7 @@
   },
   {
     "name": "Hololive - Moona Hoshinova",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Moona.Hoshinova.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Moona.Hoshinova.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1717,7 +1717,7 @@
   },
   {
     "name": "Hololive - Mori Calliope",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Mori.Calliope.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Mori.Calliope.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1730,7 +1730,7 @@
   },
   {
     "name": "Hololive - Nanashi Mumei",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Nanashi.Mumei.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Nanashi.Mumei.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1743,7 +1743,7 @@
   },
   {
     "name": "Hololive - Nerissa Ravencroft",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Nerissa.Ravencroft.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Nerissa.Ravencroft.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1756,7 +1756,7 @@
   },
   {
     "name": "Hololive - Ninomae Ina\u0027nis",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Ninomae.Ina.nis.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Ninomae.Ina.nis.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1769,7 +1769,7 @@
   },
   {
     "name": "Hololive - Ouro Kronii",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Ouro.Kronii.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Ouro.Kronii.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1782,7 +1782,7 @@
   },
   {
     "name": "Hololive - Pavolia Reine",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Pavolia.Reine.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Pavolia.Reine.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1795,7 +1795,7 @@
   },
   {
     "name": "Hololive - Raora Panthera",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Raora.Panthera.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Raora.Panthera.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1808,7 +1808,7 @@
   },
   {
     "name": "Hololive - Shiori Novella",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Shiori.Novella.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Shiori.Novella.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1821,7 +1821,7 @@
   },
   {
     "name": "Hololive - Takanashi Kiara",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Takanashi.Kiara.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Takanashi.Kiara.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1834,7 +1834,7 @@
   },
   {
     "name": "Hololive - Tsukumo Sana",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Tsukumo.Sana.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Tsukumo.Sana.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1847,7 +1847,7 @@
   },
   {
     "name": "Hololive - Vestia Zeta",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Hololive.-.Vestia.Zeta.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Hololive.-.Vestia.Zeta.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -1860,7 +1860,7 @@
   },
   {
     "name": "Homestar Runner",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Homestar.Runner.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Homestar.Runner.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1873,7 +1873,7 @@
   },
   {
     "name": "HyruleOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/HyruleOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/HyruleOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1886,7 +1886,7 @@
   },
   {
     "name": "IcS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/IcS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/IcS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1899,7 +1899,7 @@
   },
   {
     "name": "iFlat-18",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/iFlat-18.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/iFlat-18.muxthm",
     "resolution640x480": false,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1912,7 +1912,7 @@
   },
   {
     "name": "Initial D",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Initial.D.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Initial.D.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1925,7 +1925,7 @@
   },
   {
     "name": "Innuendo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Innuendo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Innuendo.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1938,7 +1938,7 @@
   },
   {
     "name": "IRIS_OS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/IRIS_OS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/IRIS_OS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1951,7 +1951,7 @@
   },
   {
     "name": "JFBC",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/JFBC.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/JFBC.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1964,7 +1964,7 @@
   },
   {
     "name": "JohtOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/JohtOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/JohtOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -1977,7 +1977,7 @@
   },
   {
     "name": "KantOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/KantOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/KantOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -1990,7 +1990,7 @@
   },
   {
     "name": "Kernel",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Kernel.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Kernel.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2003,7 +2003,7 @@
   },
   {
     "name": "KirbyOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/KirbyOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/KirbyOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2016,7 +2016,7 @@
   },
   {
     "name": "Lappy 486",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Lappy.486.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Lappy.486.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2029,7 +2029,7 @@
   },
   {
     "name": "LCD",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/LCD.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/LCD.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -2042,7 +2042,7 @@
   },
   {
     "name": "LCD H",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/LCD.H.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/LCD.H.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2055,7 +2055,7 @@
   },
   {
     "name": "LCD Plus",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/LCD.Plus.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/LCD.Plus.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2068,7 +2068,7 @@
   },
   {
     "name": "Link\u0027s Awakening DX",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Link.s.Awakening.DX.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Link.s.Awakening.DX.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2081,7 +2081,7 @@
   },
   {
     "name": "Liquid Glass",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Liquid.Glass.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Liquid.Glass.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2094,7 +2094,7 @@
   },
   {
     "name": "Lord Of The Rings",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Lord.Of.The.Rings.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Lord.Of.The.Rings.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2107,7 +2107,7 @@
   },
   {
     "name": "Luo Xiaohei",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Luo.Xiaohei.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Luo.Xiaohei.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2120,7 +2120,7 @@
   },
   {
     "name": "Lyxodius Dark Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Lyxodius.Dark.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Lyxodius.Dark.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2133,7 +2133,7 @@
   },
   {
     "name": "Lyxodius Dark Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Lyxodius.Dark.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Lyxodius.Dark.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2146,7 +2146,7 @@
   },
   {
     "name": "Lyxodius Dark Grey",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Lyxodius.Dark.Grey.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Lyxodius.Dark.Grey.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2159,7 +2159,7 @@
   },
   {
     "name": "Majora",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Majora.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Majora.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2172,7 +2172,7 @@
   },
   {
     "name": "Marbles",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Marbles.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Marbles.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2185,7 +2185,7 @@
   },
   {
     "name": "mario",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mario.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mario.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2198,7 +2198,7 @@
   },
   {
     "name": "Mario and Friends",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Mario.and.Friends.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Mario.and.Friends.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2211,7 +2211,7 @@
   },
   {
     "name": "Mario Luigi - LEpopee Fraternelle",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Mario.Luigi.-.LEpopee.Fraternelle.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Mario.Luigi.-.LEpopee.Fraternelle.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2224,7 +2224,7 @@
   },
   {
     "name": "Marvel",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Marvel.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Marvel.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2237,7 +2237,7 @@
   },
   {
     "name": "Material Like - Cyan",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Material.Like.-.Cyan.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Material.Like.-.Cyan.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2250,7 +2250,7 @@
   },
   {
     "name": "Material Like - Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Material.Like.-.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Material.Like.-.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2263,7 +2263,7 @@
   },
   {
     "name": "Material Like - Indigo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Material.Like.-.Indigo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Material.Like.-.Indigo.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2276,7 +2276,7 @@
   },
   {
     "name": "Material Like - Mustard",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Material.Like.-.Mustard.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Material.Like.-.Mustard.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2289,7 +2289,7 @@
   },
   {
     "name": "Material Like - Pink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Material.Like.-.Pink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Material.Like.-.Pink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2302,7 +2302,7 @@
   },
   {
     "name": "McUnhinged",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/McUnhinged.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/McUnhinged.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2315,7 +2315,7 @@
   },
   {
     "name": "MegaMan",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MegaMan.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MegaMan.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2328,7 +2328,7 @@
   },
   {
     "name": "Megaman Battle Network",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Megaman.Battle.Network.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Megaman.Battle.Network.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2341,7 +2341,7 @@
   },
   {
     "name": "Megaman Zero",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Megaman.Zero.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Megaman.Zero.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2354,7 +2354,7 @@
   },
   {
     "name": "Megaman Zero X",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Megaman.Zero.X.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Megaman.Zero.X.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2367,7 +2367,7 @@
   },
   {
     "name": "migu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/migu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/migu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2380,7 +2380,7 @@
   },
   {
     "name": "mini grid",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mini.grid.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mini.grid.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2393,7 +2393,7 @@
   },
   {
     "name": "Mini Play",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Mini.Play.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Mini.Play.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2406,7 +2406,7 @@
   },
   {
     "name": "Minimal Round Grid",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2419,7 +2419,7 @@
   },
   {
     "name": "Minimal Round Grid Amethyst",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Amethyst.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Amethyst.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2432,7 +2432,7 @@
   },
   {
     "name": "Minimal Round Grid Cherry",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Cherry.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Cherry.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2445,7 +2445,7 @@
   },
   {
     "name": "Minimal Round Grid Dark Cherry",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Dark.Cherry.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Dark.Cherry.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2458,7 +2458,7 @@
   },
   {
     "name": "Minimal Round Grid Emerald",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Emerald.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Emerald.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2471,7 +2471,7 @@
   },
   {
     "name": "Minimal Round Grid Lime",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Lime.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Lime.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2484,7 +2484,7 @@
   },
   {
     "name": "Minimal Round Grid Metal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Metal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Metal.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2497,7 +2497,7 @@
   },
   {
     "name": "Minimal Round Grid Night",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Night.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Night.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2510,7 +2510,7 @@
   },
   {
     "name": "Minimal Round Grid Ocean",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Ocean.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Ocean.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2523,7 +2523,7 @@
   },
   {
     "name": "Minimal Round Grid Summer",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Minimal.Round.Grid.Summer.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Minimal.Round.Grid.Summer.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2536,7 +2536,7 @@
   },
   {
     "name": "MiniUI muOS Chronoss v1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MiniUI.muOS.Chronoss.v1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MiniUI.muOS.Chronoss.v1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2549,7 +2549,7 @@
   },
   {
     "name": "MiniUI muOS Chronoss v2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MiniUI.muOS.Chronoss.v2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MiniUI.muOS.Chronoss.v2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2562,7 +2562,7 @@
   },
   {
     "name": "MinUIfied - Horizontal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MinUIfied.-.Horizontal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MinUIfied.-.Horizontal.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2575,7 +2575,7 @@
   },
   {
     "name": "MinUIfied - Horizontal-Alt",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MinUIfied.-.Horizontal-Alt.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MinUIfied.-.Horizontal-Alt.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2588,7 +2588,7 @@
   },
   {
     "name": "MinUIfied - Vertical",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MinUIfied.-.Vertical.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MinUIfied.-.Vertical.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2601,7 +2601,7 @@
   },
   {
     "name": "mu-rder-OS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mu-rder-OS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mu-rder-OS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2614,7 +2614,7 @@
   },
   {
     "name": "mu98",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mu98.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mu98.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2627,7 +2627,7 @@
   },
   {
     "name": "mubiOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mubiOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mubiOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2640,7 +2640,7 @@
   },
   {
     "name": "MuBuntu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuBuntu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuBuntu.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2653,7 +2653,7 @@
   },
   {
     "name": "muDeck",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muDeck.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muDeck.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2666,7 +2666,7 @@
   },
   {
     "name": "muDS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muDS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muDS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -2679,7 +2679,7 @@
   },
   {
     "name": "muDS Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muDS.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muDS.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -2692,7 +2692,7 @@
   },
   {
     "name": "mugar",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mugar.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mugar.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2705,7 +2705,7 @@
   },
   {
     "name": "MuGB",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuGB.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuGB.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2718,7 +2718,7 @@
   },
   {
     "name": "muLCARS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muLCARS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muLCARS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2731,7 +2731,7 @@
   },
   {
     "name": "muOS - Banana",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Banana.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Banana.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2744,7 +2744,7 @@
   },
   {
     "name": "muOS - Banana-Cyan",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Banana-Cyan.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Banana-Cyan.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2757,7 +2757,7 @@
   },
   {
     "name": "muOS - Beans",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Beans.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Beans.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2770,7 +2770,7 @@
   },
   {
     "name": "muOS - Classic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Classic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Classic.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2783,7 +2783,7 @@
   },
   {
     "name": "muOS - Classic Mono",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Classic.Mono.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Classic.Mono.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2796,7 +2796,7 @@
   },
   {
     "name": "muOS - Concise",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Concise.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Concise.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2809,7 +2809,7 @@
   },
   {
     "name": "muOS - Concise-Purple",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Concise-Purple.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Concise-Purple.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2822,7 +2822,7 @@
   },
   {
     "name": "muOS - Horizontal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Horizontal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Horizontal.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2835,7 +2835,7 @@
   },
   {
     "name": "muOS - Mup",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Mup.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Mup.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2848,7 +2848,7 @@
   },
   {
     "name": "muOS - NeXT",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.NeXT.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.NeXT.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2861,7 +2861,7 @@
   },
   {
     "name": "muOS - Pixels",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.-.Pixels.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.-.Pixels.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2874,7 +2874,7 @@
   },
   {
     "name": "MuOS Advance Pixie",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Advance.Pixie.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Advance.Pixie.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2887,7 +2887,7 @@
   },
   {
     "name": "muOS Banana - blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Banana.-.blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Banana.-.blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": true,
@@ -2900,7 +2900,7 @@
   },
   {
     "name": "Muos Console Grid",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Muos.Console.Grid.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Muos.Console.Grid.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2913,7 +2913,7 @@
   },
   {
     "name": "MuOS GameBoy 2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.GameBoy.2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.GameBoy.2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2926,7 +2926,7 @@
   },
   {
     "name": "MuOS Mario Banana",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Mario.Banana.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Mario.Banana.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -2939,7 +2939,7 @@
   },
   {
     "name": "muOS Monochrome",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Monochrome.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Monochrome.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2952,7 +2952,7 @@
   },
   {
     "name": "muOS Monochrome - DMG",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Monochrome.-.DMG.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Monochrome.-.DMG.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2965,7 +2965,7 @@
   },
   {
     "name": "muOS Monochrome - orange",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Monochrome.-.orange.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Monochrome.-.orange.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -2978,7 +2978,7 @@
   },
   {
     "name": "MuOS Nord",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Nord.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Nord.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": true,
@@ -2991,7 +2991,7 @@
   },
   {
     "name": "MuOS Peach",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Peach.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Peach.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3004,7 +3004,7 @@
   },
   {
     "name": "MuOS SNES Banana 1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.SNES.Banana.1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.SNES.Banana.1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3017,7 +3017,7 @@
   },
   {
     "name": "MuOS SNES Banana 2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.SNES.Banana.2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.SNES.Banana.2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3030,7 +3030,7 @@
   },
   {
     "name": "MuOS SNES Banana 3",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.SNES.Banana.3.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.SNES.Banana.3.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3043,7 +3043,7 @@
   },
   {
     "name": "muOS Valley",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Valley.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Valley.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3056,7 +3056,7 @@
   },
   {
     "name": "MuOS Wario 1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Wario.1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Wario.1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3069,7 +3069,7 @@
   },
   {
     "name": "MuOS Wario 2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Wario.2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Wario.2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3082,7 +3082,7 @@
   },
   {
     "name": "MuOS Wario 3",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Wario.3.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Wario.3.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3095,7 +3095,7 @@
   },
   {
     "name": "muOS X - Mountain Lion",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.X.-.Mountain.Lion.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.X.-.Mountain.Lion.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3108,7 +3108,7 @@
   },
   {
     "name": "MuOS Yoshi",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuOS.Yoshi.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuOS.Yoshi.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3121,7 +3121,7 @@
   },
   {
     "name": "muOS.Sonic.2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS.Sonic.2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS.Sonic.2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3134,7 +3134,7 @@
   },
   {
     "name": "muOScraft",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOScraft.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOScraft.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3147,7 +3147,7 @@
   },
   {
     "name": "muOScraft - RUS_ver",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOScraft.-.RUS_ver.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOScraft.-.RUS_ver.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3160,7 +3160,7 @@
   },
   {
     "name": "muOSWin3.1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOSWin3.1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOSWin3.1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3173,7 +3173,7 @@
   },
   {
     "name": "muOS_Terminal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muOS_Terminal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muOS_Terminal.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3186,7 +3186,7 @@
   },
   {
     "name": "mushtube",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/mushtube.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/mushtube.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3199,7 +3199,7 @@
   },
   {
     "name": "MustardDex - Bayleef",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Bayleef.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Bayleef.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3212,7 +3212,7 @@
   },
   {
     "name": "MustardDex - Blastoise",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Blastoise.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Blastoise.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3225,7 +3225,7 @@
   },
   {
     "name": "MustardDex - Blaziken",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Blaziken.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Blaziken.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3238,7 +3238,7 @@
   },
   {
     "name": "MustardDex - Bulbasaur",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Bulbasaur.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Bulbasaur.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3251,7 +3251,7 @@
   },
   {
     "name": "MustardDex - Charizard",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Charizard.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Charizard.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3264,7 +3264,7 @@
   },
   {
     "name": "MustardDex - Charmander",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Charmander.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Charmander.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3277,7 +3277,7 @@
   },
   {
     "name": "MustardDex - Charmeleon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Charmeleon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Charmeleon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3290,7 +3290,7 @@
   },
   {
     "name": "MustardDex - Chikorita",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Chikorita.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Chikorita.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3303,7 +3303,7 @@
   },
   {
     "name": "MustardDex - Combusken",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Combusken.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Combusken.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3316,7 +3316,7 @@
   },
   {
     "name": "MustardDex - Crobat",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Crobat.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Crobat.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3329,7 +3329,7 @@
   },
   {
     "name": "MustardDex - Croconaw",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Croconaw.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Croconaw.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3342,7 +3342,7 @@
   },
   {
     "name": "MustardDex - Cyndaquil",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Cyndaquil.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Cyndaquil.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3355,7 +3355,7 @@
   },
   {
     "name": "MustardDex - Eevee",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Eevee.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Eevee.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3368,7 +3368,7 @@
   },
   {
     "name": "MustardDex - Espeon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Espeon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Espeon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3381,7 +3381,7 @@
   },
   {
     "name": "MustardDex - Feraligatr",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Feraligatr.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Feraligatr.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3394,7 +3394,7 @@
   },
   {
     "name": "MustardDex - Flareon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Flareon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Flareon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3407,7 +3407,7 @@
   },
   {
     "name": "MustardDex - Gastly",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Gastly.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Gastly.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3420,7 +3420,7 @@
   },
   {
     "name": "MustardDex - Gengar",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Gengar.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Gengar.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3433,7 +3433,7 @@
   },
   {
     "name": "MustardDex - Glaceon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Glaceon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Glaceon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3446,7 +3446,7 @@
   },
   {
     "name": "MustardDex - Golbat",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Golbat.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Golbat.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3459,7 +3459,7 @@
   },
   {
     "name": "MustardDex - Grovyle",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Grovyle.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Grovyle.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3472,7 +3472,7 @@
   },
   {
     "name": "MustardDex - Haunter",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Haunter.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Haunter.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3485,7 +3485,7 @@
   },
   {
     "name": "MustardDex - Ivysaur",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Ivysaur.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Ivysaur.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3498,7 +3498,7 @@
   },
   {
     "name": "MustardDex - Jolteon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Jolteon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Jolteon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3511,7 +3511,7 @@
   },
   {
     "name": "MustardDex - Leafeon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Leafeon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Leafeon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3524,7 +3524,7 @@
   },
   {
     "name": "MustardDex - Marshtomp",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Marshtomp.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Marshtomp.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3537,7 +3537,7 @@
   },
   {
     "name": "MustardDex - Meganium",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Meganium.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Meganium.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3550,7 +3550,7 @@
   },
   {
     "name": "MustardDex - Mudkip",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Mudkip.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Mudkip.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3563,7 +3563,7 @@
   },
   {
     "name": "MustardDex - Pichu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Pichu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Pichu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3576,7 +3576,7 @@
   },
   {
     "name": "MustardDex - Pikachu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Pikachu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Pikachu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3589,7 +3589,7 @@
   },
   {
     "name": "MustardDex - Quilava",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Quilava.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Quilava.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3602,7 +3602,7 @@
   },
   {
     "name": "MustardDex - Raichu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Raichu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Raichu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3615,7 +3615,7 @@
   },
   {
     "name": "MustardDex - Sceptile",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Sceptile.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Sceptile.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3628,7 +3628,7 @@
   },
   {
     "name": "MustardDex - Squirtle",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Squirtle.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Squirtle.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3641,7 +3641,7 @@
   },
   {
     "name": "MustardDex - Swampert",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Swampert.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Swampert.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3654,7 +3654,7 @@
   },
   {
     "name": "MustardDex - Torchic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Torchic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Torchic.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3667,7 +3667,7 @@
   },
   {
     "name": "MustardDex - Totodile",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Totodile.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Totodile.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3680,7 +3680,7 @@
   },
   {
     "name": "MustardDex - Treecko",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Treecko.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Treecko.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3693,7 +3693,7 @@
   },
   {
     "name": "MustardDex - Typhlosion",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Typhlosion.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Typhlosion.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3706,7 +3706,7 @@
   },
   {
     "name": "MustardDex - Umbreon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Umbreon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Umbreon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3719,7 +3719,7 @@
   },
   {
     "name": "MustardDex - Vaporeon",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Vaporeon.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Vaporeon.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3732,7 +3732,7 @@
   },
   {
     "name": "MustardDex - Venusaur",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Venusaur.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Venusaur.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3745,7 +3745,7 @@
   },
   {
     "name": "MustardDex - Wartortle",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Wartortle.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Wartortle.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3758,7 +3758,7 @@
   },
   {
     "name": "MustardDex - Zubat",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardDex.-.Zubat.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardDex.-.Zubat.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3771,7 +3771,7 @@
   },
   {
     "name": "MustardFighter",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardFighter.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardFighter.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3784,7 +3784,7 @@
   },
   {
     "name": "MustardOS-Grid",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3797,7 +3797,7 @@
   },
   {
     "name": "MustardOS-Grid-Alt",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-Alt.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-Alt.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3810,7 +3810,7 @@
   },
   {
     "name": "MustardOS-Grid-Carousel",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-Carousel.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-Carousel.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3823,7 +3823,7 @@
   },
   {
     "name": "MustardOS-Grid-Carousel-2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-Carousel-2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-Carousel-2.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3836,7 +3836,7 @@
   },
   {
     "name": "MustardOS-Grid-ES-Theme",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-ES-Theme.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-ES-Theme.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3849,7 +3849,7 @@
   },
   {
     "name": "MustardOS-Grid-ES-Theme-Alt",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-ES-Theme-Alt.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-ES-Theme-Alt.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3862,7 +3862,7 @@
   },
   {
     "name": "MustardOS-Grid-ES-Theme-Alt-2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MustardOS-Grid-ES-Theme-Alt-2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MustardOS-Grid-ES-Theme-Alt-2.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3875,7 +3875,7 @@
   },
   {
     "name": "muVB",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muVB.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muVB.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3888,7 +3888,7 @@
   },
   {
     "name": "Muvbox Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Muvbox.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Muvbox.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": true,
@@ -3901,7 +3901,7 @@
   },
   {
     "name": "muXbox",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muXbox.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muXbox.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3914,7 +3914,7 @@
   },
   {
     "name": "muXbox Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muXbox.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muXbox.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -3927,7 +3927,7 @@
   },
   {
     "name": "muXP",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/muXP.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/muXP.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -3940,7 +3940,7 @@
   },
   {
     "name": "MuxRemix-Core",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuxRemix-Core.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuxRemix-Core.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3953,7 +3953,7 @@
   },
   {
     "name": "MuxRemix-Grid",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/MuxRemix-Grid.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/MuxRemix-Grid.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3966,7 +3966,7 @@
   },
   {
     "name": "NeoRetro-Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/NeoRetro-Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/NeoRetro-Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3979,7 +3979,7 @@
   },
   {
     "name": "NeoRetro-Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/NeoRetro-Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/NeoRetro-Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -3992,7 +3992,7 @@
   },
   {
     "name": "NES muOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/NES.muOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/NES.muOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4005,7 +4005,7 @@
   },
   {
     "name": "New Classic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/New.Classic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/New.Classic.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4018,7 +4018,7 @@
   },
   {
     "name": "Nokia",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Nokia.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Nokia.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4031,7 +4031,7 @@
   },
   {
     "name": "Nook Phone",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Nook.Phone.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Nook.Phone.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4044,7 +4044,7 @@
   },
   {
     "name": "Ntheme",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ntheme.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ntheme.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4057,7 +4057,7 @@
   },
   {
     "name": "Ntheme RusEdition",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ntheme.RusEdition.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ntheme.RusEdition.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4070,7 +4070,7 @@
   },
   {
     "name": "nxOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/nxOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/nxOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4083,7 +4083,7 @@
   },
   {
     "name": "Old JohtOS - Gold",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Old.JohtOS.-.Gold.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Old.JohtOS.-.Gold.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4096,7 +4096,7 @@
   },
   {
     "name": "Old JohtOS - Kris",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Old.JohtOS.-.Kris.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Old.JohtOS.-.Kris.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4109,7 +4109,7 @@
   },
   {
     "name": "One Piece",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/One.Piece.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/One.Piece.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4122,7 +4122,7 @@
   },
   {
     "name": "OneTwo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/OneTwo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/OneTwo.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -4135,7 +4135,7 @@
   },
   {
     "name": "Orange",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Orange.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Orange.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -4148,7 +4148,7 @@
   },
   {
     "name": "Ordinateur banane",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ordinateur.banane.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ordinateur.banane.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4161,7 +4161,7 @@
   },
   {
     "name": "Ordinateur grille",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ordinateur.grille.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ordinateur.grille.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4174,7 +4174,7 @@
   },
   {
     "name": "Ordinateur sci-fi",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ordinateur.sci-fi.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ordinateur.sci-fi.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4187,7 +4187,7 @@
   },
   {
     "name": "Ornata",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ornata.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ornata.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4200,7 +4200,7 @@
   },
   {
     "name": "Peckish Jills",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Peckish.Jills.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Peckish.Jills.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4213,7 +4213,7 @@
   },
   {
     "name": "Persona 4",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Persona.4.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Persona.4.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4226,7 +4226,7 @@
   },
   {
     "name": "Pikachu - SP",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pikachu.-.SP.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pikachu.-.SP.muxthm",
     "resolution640x480": false,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -4239,7 +4239,7 @@
   },
   {
     "name": "Pip-Boy",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pip-Boy.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pip-Boy.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4252,7 +4252,7 @@
   },
   {
     "name": "Pip-Boy Frameless",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pip-Boy.Frameless.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pip-Boy.Frameless.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4265,7 +4265,7 @@
   },
   {
     "name": "pipboy",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/pipboy.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/pipboy.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4278,7 +4278,7 @@
   },
   {
     "name": "pipboy-tube",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/pipboy-tube.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/pipboy-tube.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4291,7 +4291,7 @@
   },
   {
     "name": "Pixel World v2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pixel.World.v2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pixel.World.v2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4304,7 +4304,7 @@
   },
   {
     "name": "Plexus",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Plexus.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Plexus.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": true,
@@ -4317,7 +4317,7 @@
   },
   {
     "name": "Pokemon Lets Go Pikachu",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pokemon.Lets.Go.Pikachu.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pokemon.Lets.Go.Pikachu.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4330,7 +4330,7 @@
   },
   {
     "name": "Pokemon World",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Pokemon.World.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Pokemon.World.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4343,7 +4343,7 @@
   },
   {
     "name": "PokeNav",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PokeNav.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PokeNav.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4356,7 +4356,7 @@
   },
   {
     "name": "POP - Battle Network Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Battle.Network.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Battle.Network.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4369,7 +4369,7 @@
   },
   {
     "name": "POP - Gandalf Grey",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Gandalf.Grey.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Gandalf.Grey.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4382,7 +4382,7 @@
   },
   {
     "name": "POP - Not A Phase Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Not.A.Phase.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Not.A.Phase.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4395,7 +4395,7 @@
   },
   {
     "name": "POP - Orange Cream",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Orange.Cream.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Orange.Cream.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4408,7 +4408,7 @@
   },
   {
     "name": "POP - Particularly Pink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Particularly.Pink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Particularly.Pink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4421,7 +4421,7 @@
   },
   {
     "name": "POP - Taro Purple",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/POP.-.Taro.Purple.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/POP.-.Taro.Purple.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4434,7 +4434,7 @@
   },
   {
     "name": "Popeye ZHCN",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Popeye.ZHCN.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Popeye.ZHCN.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4447,7 +4447,7 @@
   },
   {
     "name": "Project Nostalgia",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Project.Nostalgia.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Project.Nostalgia.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4460,7 +4460,7 @@
   },
   {
     "name": "PS Aqua",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Aqua.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Aqua.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4473,7 +4473,7 @@
   },
   {
     "name": "PS Black",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Black.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Black.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4486,7 +4486,7 @@
   },
   {
     "name": "PS Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4499,7 +4499,7 @@
   },
   {
     "name": "PS Bronze",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Bronze.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Bronze.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4512,7 +4512,7 @@
   },
   {
     "name": "PS Candy",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Candy.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Candy.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4525,7 +4525,7 @@
   },
   {
     "name": "PS Gold",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Gold.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Gold.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4538,7 +4538,7 @@
   },
   {
     "name": "PS Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4551,7 +4551,7 @@
   },
   {
     "name": "PS Grey",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Grey.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Grey.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4564,7 +4564,7 @@
   },
   {
     "name": "PS Orange",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Orange.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Orange.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4577,7 +4577,7 @@
   },
   {
     "name": "PS Purple",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Purple.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Purple.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4590,7 +4590,7 @@
   },
   {
     "name": "PS Red",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Red.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Red.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4603,7 +4603,7 @@
   },
   {
     "name": "PS Silver",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Silver.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Silver.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4616,7 +4616,7 @@
   },
   {
     "name": "PS Violet",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/PS.Violet.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/PS.Violet.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4629,7 +4629,7 @@
   },
   {
     "name": "Purple Night",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Purple.Night.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Purple.Night.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4642,7 +4642,7 @@
   },
   {
     "name": "QuiK Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/QuiK.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/QuiK.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4655,7 +4655,7 @@
   },
   {
     "name": "Reflections",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Reflections.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Reflections.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4668,7 +4668,7 @@
   },
   {
     "name": "Retro Glow Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4681,7 +4681,7 @@
   },
   {
     "name": "Retro Glow Classic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Classic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Classic.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4694,7 +4694,7 @@
   },
   {
     "name": "Retro Glow Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4707,7 +4707,7 @@
   },
   {
     "name": "Retro Glow Light Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Light.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Light.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4720,7 +4720,7 @@
   },
   {
     "name": "Retro Glow Pink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Pink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Pink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4733,7 +4733,7 @@
   },
   {
     "name": "Retro Glow Red",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Red.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Red.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4746,7 +4746,7 @@
   },
   {
     "name": "Retro Glow Yellow",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Retro.Glow.Yellow.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Retro.Glow.Yellow.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4759,7 +4759,7 @@
   },
   {
     "name": "RetroComic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/RetroComic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/RetroComic.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4772,7 +4772,7 @@
   },
   {
     "name": "rgui - Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/rgui.-.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/rgui.-.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4785,7 +4785,7 @@
   },
   {
     "name": "round",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/round.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/round.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -4798,7 +4798,7 @@
   },
   {
     "name": "Royal CriMUson",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.CriMUson.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.CriMUson.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4811,7 +4811,7 @@
   },
   {
     "name": "Royal Dark MU",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.Dark.MU.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.Dark.MU.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4824,7 +4824,7 @@
   },
   {
     "name": "Royal MU",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.MU.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.MU.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4837,7 +4837,7 @@
   },
   {
     "name": "Royal MU Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.MU.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.MU.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4850,7 +4850,7 @@
   },
   {
     "name": "Royal MU Noir",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.MU.Noir.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.MU.Noir.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4863,7 +4863,7 @@
   },
   {
     "name": "Royal Orange MU",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Royal.Orange.MU.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Royal.Orange.MU.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4876,7 +4876,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Blue",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Blue.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Blue.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4889,7 +4889,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Green",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Green.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Green.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4902,7 +4902,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Orange",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Orange.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Orange.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4915,7 +4915,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Pink",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Pink.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Pink.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4928,7 +4928,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Purple",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Purple.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Purple.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4941,7 +4941,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - Red",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.Red.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.Red.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4954,7 +4954,7 @@
   },
   {
     "name": "Rusty \u0026 Sox - White",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Rusty.Sox.-.White.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Rusty.Sox.-.White.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4967,7 +4967,7 @@
   },
   {
     "name": "SA2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SA2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SA2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4980,7 +4980,7 @@
   },
   {
     "name": "SayOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SayOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SayOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -4993,7 +4993,7 @@
   },
   {
     "name": "ScreenLight - Neon Glass (Complete)",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/ScreenLight.-.Neon.Glass.Complete.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/ScreenLight.-.Neon.Glass.Complete.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5006,7 +5006,7 @@
   },
   {
     "name": "sharp_muOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/sharp_muOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/sharp_muOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5019,7 +5019,7 @@
   },
   {
     "name": "Sheikah Slate",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Sheikah.Slate.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Sheikah.Slate.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5032,7 +5032,7 @@
   },
   {
     "name": "Shindows 0.2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Shindows.0.2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Shindows.0.2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5045,7 +5045,7 @@
   },
   {
     "name": "Sinapis Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Sinapis.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Sinapis.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5058,7 +5058,7 @@
   },
   {
     "name": "SMBW OS Theme",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SMBW.OS.Theme.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SMBW.OS.Theme.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5071,7 +5071,7 @@
   },
   {
     "name": "SNES Station Theme",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SNES.Station.Theme.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SNES.Station.Theme.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5084,7 +5084,7 @@
   },
   {
     "name": "Sonic",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Sonic.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Sonic.muxthm",
     "resolution640x480": false,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -5097,7 +5097,7 @@
   },
   {
     "name": "Sonic-Horizontal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Sonic-Horizontal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Sonic-Horizontal.muxthm",
     "resolution640x480": false,
     "resolution720x480": true,
     "resolution720x720": false,
@@ -5110,7 +5110,7 @@
   },
   {
     "name": "SonicMegaCollection",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SonicMegaCollection.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SonicMegaCollection.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5123,7 +5123,7 @@
   },
   {
     "name": "SOTN",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SOTN.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SOTN.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5136,7 +5136,7 @@
   },
   {
     "name": "SSBM v3",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/SSBM.v3.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/SSBM.v3.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5149,7 +5149,7 @@
   },
   {
     "name": "StageSelect",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/StageSelect.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/StageSelect.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5162,7 +5162,7 @@
   },
   {
     "name": "Street Fighter",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Street.Fighter.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Street.Fighter.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5175,7 +5175,7 @@
   },
   {
     "name": "Switch",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Switch.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Switch.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5188,7 +5188,7 @@
   },
   {
     "name": "Switch muOS Dark Mode H",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Switch.muOS.Dark.Mode.H.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Switch.muOS.Dark.Mode.H.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5201,7 +5201,7 @@
   },
   {
     "name": "Switch muOS Dark Mode Plus",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Switch.muOS.Dark.Mode.Plus.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Switch.muOS.Dark.Mode.Plus.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5214,7 +5214,7 @@
   },
   {
     "name": "TakanakaOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/TakanakaOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/TakanakaOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5227,7 +5227,7 @@
   },
   {
     "name": "Tang-o-radient",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Tang-o-radient.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Tang-o-radient.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5240,7 +5240,7 @@
   },
   {
     "name": "Tang-o-roundient A",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Tang-o-roundient.A.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Tang-o-roundient.A.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5253,7 +5253,7 @@
   },
   {
     "name": "Tang-o-roundient B",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Tang-o-roundient.B.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Tang-o-roundient.B.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5266,7 +5266,7 @@
   },
   {
     "name": "TechDweeb",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/TechDweeb.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/TechDweeb.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5279,7 +5279,7 @@
   },
   {
     "name": "Terminal",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Terminal.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Terminal.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5292,7 +5292,7 @@
   },
   {
     "name": "Terminal - Redacted",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Terminal.-.Redacted.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Terminal.-.Redacted.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -5305,7 +5305,7 @@
   },
   {
     "name": "The Beginning of the End",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/The.Beginning.of.the.End.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/The.Beginning.of.the.End.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5318,7 +5318,7 @@
   },
   {
     "name": "The Witcher 3 Animated",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/The.Witcher.3.Animated.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/The.Witcher.3.Animated.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5331,7 +5331,7 @@
   },
   {
     "name": "The Witcher 3 Static",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/The.Witcher.3.Static.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/The.Witcher.3.Static.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5344,7 +5344,7 @@
   },
   {
     "name": "TilesV1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/TilesV1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/TilesV1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5357,7 +5357,7 @@
   },
   {
     "name": "TokyoNightOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/TokyoNightOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/TokyoNightOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5370,7 +5370,7 @@
   },
   {
     "name": "TriMuOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/TriMuOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/TriMuOS.muxthm",
     "resolution640x480": false,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5383,7 +5383,7 @@
   },
   {
     "name": "Turtles",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Turtles.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Turtles.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5396,7 +5396,7 @@
   },
   {
     "name": "Untitled Goose GameOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Untitled.Goose.GameOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Untitled.Goose.GameOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -5409,7 +5409,7 @@
   },
   {
     "name": "Vaguely Pixelated",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Vaguely.Pixelated.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Vaguely.Pixelated.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5422,7 +5422,7 @@
   },
   {
     "name": "vcrOS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/vcrOS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/vcrOS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5435,7 +5435,7 @@
   },
   {
     "name": "Verde Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Verde.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Verde.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5448,7 +5448,7 @@
   },
   {
     "name": "Verde Light",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Verde.Light.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Verde.Light.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5461,7 +5461,7 @@
   },
   {
     "name": "Victoria Bitter",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Victoria.Bitter.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Victoria.Bitter.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5474,7 +5474,7 @@
   },
   {
     "name": "Vinesauce",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Vinesauce.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Vinesauce.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5487,7 +5487,7 @@
   },
   {
     "name": "Warcraft",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Warcraft.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Warcraft.muxthm",
     "resolution640x480": true,
     "resolution720x480": true,
     "resolution720x720": true,
@@ -5500,7 +5500,7 @@
   },
   {
     "name": "Waveworn",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Waveworn.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Waveworn.muxthm",
     "resolution640x480": false,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5513,7 +5513,7 @@
   },
   {
     "name": "WhitexBlack",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/WhitexBlack.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/WhitexBlack.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5526,7 +5526,7 @@
   },
   {
     "name": "Wiitendo",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Wiitendo.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Wiitendo.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5539,7 +5539,7 @@
   },
   {
     "name": "Wiitendo Dark",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Wiitendo.Dark.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Wiitendo.Dark.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5552,7 +5552,7 @@
   },
   {
     "name": "Windows 95",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Windows.95.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Windows.95.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5565,7 +5565,7 @@
   },
   {
     "name": "Windows NT 3.1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Windows.NT.3.1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Windows.NT.3.1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5578,7 +5578,7 @@
   },
   {
     "name": "Windows XP",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Windows.XP.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Windows.XP.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5591,7 +5591,7 @@
   },
   {
     "name": "Xmas",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Xmas.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Xmas.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5604,7 +5604,7 @@
   },
   {
     "name": "Ye Olde OS",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Ye.Olde.OS.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Ye.Olde.OS.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5617,7 +5617,7 @@
   },
   {
     "name": "YoRHa Onion v1",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/YoRHa.Onion.v1.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/YoRHa.Onion.v1.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5630,7 +5630,7 @@
   },
   {
     "name": "YoRHa Onion v2",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/YoRHa.Onion.v2.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/YoRHa.Onion.v2.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,
@@ -5643,7 +5643,7 @@
   },
   {
     "name": "Zelda Minish Cap",
-    "url": "https://github.com/MustardOS/theme/releases/download/2606.0_Andromeda_Latest/Zelda.Minish.Cap.muxthm",
+    "url": "https://github.com/MustardOS/theme/releases/download/2612_Supernova_Latest/Zelda.Minish.Cap.muxthm",
     "resolution640x480": true,
     "resolution720x480": false,
     "resolution720x720": false,

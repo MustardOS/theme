@@ -12,8 +12,8 @@ concurrency:
 env:
   # One release per MustardOS version. Devices fetch theme_data.json and every theme through
   # releases/latest/download, so the newest release must stay marked as latest.
-  RELEASE_TAG: 2606.0_Andromeda_Latest
-  RELEASE_TITLE: 2606.0 Andromeda Themes Latest
+  RELEASE_TAG: 2612_Supernova_Latest
+  RELEASE_TITLE: 2612 Supernova Themes Latest
 
 jobs:
   release:
