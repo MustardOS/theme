@@ -1,0 +1,19 @@
+by: cubicalbatch
+Warcraft - a Warcraft II theme for muOS (MustardOS)
+Supported resolutions: 640x480, 720x480, 720x720, 1024x768
+
+Warcraft II imagery, sprites, terrain tiles, UI elements, sounds, and MIDI
+music scores are from Warcraft II: Battle.net Edition (Blizzard Entertainment).
+MIDI scores rendered with FluidSynth (LGPL-2.1) and the FluidR3 GM soundfont
+by Frank Wen (MIT license).
+Assets prepared using Wargus wartool (GPL-2.0, not bundled).
+
+Fonts (SIL Open Font License 1.1, modified copies renamed as required):
+  Warcraft Display = Almendra Bold, (c) 2011-2012 Ana Sanfelippo
+    (Reserved Font Name "Almendra"), with lining digits from Alegreya Bold,
+    (c) 2011 The Alegreya Project Authors.
+  Warcraft Sans = Alegreya Sans Bold, (c) 2013 The Alegreya Sans Project Authors,
+    lining figures, subset.
+  License texts: font/OFL-*.txt
+
+List glyphs not included here fall back to the muOS default theme.

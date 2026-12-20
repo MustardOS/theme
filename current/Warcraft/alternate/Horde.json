@@ -1,0 +1,211 @@
+{
+  "scheme": {
+    "background": {
+      "background": "#16100B",
+      "gradient": {
+        "color": "#16100B"
+      }
+    },
+    "battery": {
+      "normal": "#FFECCB",
+      "active": "#9BE36A",
+      "low": "#FF8A6A"
+    },
+    "network": {
+      "normal": "#8C7E6C",
+      "active": "#FFECCB"
+    },
+    "bluetooth": {
+      "normal": "#8C7E6C",
+      "active": "#FFECCB"
+    },
+    "date": {
+      "text": "#FFECCB"
+    },
+    "footer": {
+      "background": "#5E110C",
+      "text": "#FFECCB"
+    },
+    "header": {
+      "background": "#5E110C",
+      "text": "#FFECCB"
+    },
+    "help": {
+      "background": "#34220F",
+      "border": "#B07A38",
+      "content": "#EFE6D6",
+      "title": "#F2B04A"
+    },
+    "dialogue": {
+      "background": "#34220F",
+      "border": "#B07A38",
+      "title": "#F2B04A",
+      "content": "#EFE6D6",
+      "option": "#FFF3D2",
+      "selection": "#8C1D13"
+    },
+    "navigation": {
+      "lr": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "ud": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "a": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "b": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "c": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "x": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "y": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "z": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      },
+      "menu": {
+        "glyph": "#FFFFFF",
+        "text": "#FFECCB"
+      }
+    },
+    "grid": {
+      "cell": {
+        "default": {
+          "text": "#ECDCC0",
+          "background": "#120C09",
+          "background_gradient_color": "#1F1510",
+          "border": "#8C7E6C"
+        },
+        "focus": {
+          "text": "#FFF0CC",
+          "background": "#B3291C",
+          "background_gradient_color": "#5E110C",
+          "border": "#F2B04A"
+        }
+      },
+      "current": {
+        "item": {
+          "label": {
+            "background": "#1F1510",
+            "text": "#FFF0CC",
+            "border": "#F2B04A",
+            "background_gradient_color": "#1F1510"
+          }
+        }
+      }
+    },
+    "list": {
+      "default": {
+        "background": "#1F1510",
+        "indicator": "#F2B04A",
+        "text": "#EFE6D6",
+        "glyph": {
+          "recolour": "#C9B08C"
+        },
+        "shadow": {
+          "colour": "#000000"
+        }
+      },
+      "disabled": {
+        "text": "#8C7E6C"
+      },
+      "focus": {
+        "background": "#B3291C",
+        "indicator": "#F2B04A",
+        "text": "#FFF0CC",
+        "glyph": {
+          "recolour": "#FFF0CC"
+        },
+        "shadow": {
+          "colour": "#000000"
+        }
+      }
+    },
+    "image_list": {
+      "recolour": "#EFE6D6",
+      "image": {
+        "preview": {
+          "recolour": "#EFE6D6"
+        }
+      }
+    },
+    "charging": {
+      "background": "#1F1510",
+      "text": "#FFECCB"
+    },
+    "verbose": {
+      "boot": {
+        "background": "#1F1510",
+        "text": "#FFECCB"
+      }
+    },
+    "keyboard": {
+      "background": "#1F1510",
+      "border": "#B07A38",
+      "text": "#EFE6D6",
+      "text_focus": "#FFF0CC",
+      "item": {
+        "background": "#120C09",
+        "background_focus": "#9A2216",
+        "border": "#8C7E6C",
+        "border_focus": "#F2B04A",
+        "shadow": {
+          "colour": "#000000",
+          "colour_focus": "#000000"
+        }
+      }
+    },
+    "notification": {
+      "background": "#34220F",
+      "border": "#B07A38",
+      "text": "#EFE6D6"
+    },
+    "bar": {
+      "background": "#34220F",
+      "border": "#B07A38",
+      "progress": {
+        "background": "#140D07",
+        "active": {
+          "background": "#C0321F"
+        }
+      },
+      "icon": "#EFE6D6"
+    },
+    "roll": {
+      "text": "#EFE6D6",
+      "background": "#1F1510",
+      "select": {
+        "text": "#FFF0CC",
+        "background": "#8C1D13"
+      },
+      "border": {
+        "colour": "#F2B04A"
+      }
+    },
+    "counter": {
+      "border": {
+        "colour": "#B07A38"
+      },
+      "background": "#1F1510",
+      "text": "#F0B45C"
+    },
+    "terminal": {
+      "foreground": "EFE6D6",
+      "background": "000000"
+    }
+  }
+}
