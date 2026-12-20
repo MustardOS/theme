@@ -1,0 +1,22 @@
+by: platqr
+Theme: 1bit by platqr (640x480, 720x480, 720x576, 720x720, 1024x768, 1280x720, 1920x1080)
+Based on the layout ideas of Dracula (antiKk) and TokyoNightOS (Voxie)
+Font: JetBrains Mono NL by JetBrains, SIL Open Font License 1.1 (see font/OFL.txt)
+Glyphs: falls back to the MustardOS internal set (Line Icons), recoloured to the active palette
+Palettes (from lospec.com/palette-list):
+  Bitbee - created by Poltergasm
+  Casio Basic - created by graph100
+  CGA Pastel 640x200 Mode - created by merlinhacker yt
+  Cornsole2 - created by sudo_whoami
+  Dark Ages (1bit - Dark Ages) - created by mollokow
+  Mac Paint - created by Polyducks
+  Macao 12 - created by butterbox
+  Noire Truth - created by Cheeseismysoul
+  Obra Dinn - IBM 8503 - submitted by PureAsbestos; colours from Return of the Obra Dinn by Lucas Pope
+  Obra Dinn - Zenith ZVM 1240 - submitted by PureAsbestos; colours from Return of the Obra Dinn by Lucas Pope
+  Pastelito2 - created by Anubi
+  Pepper (1 Bit - Pepper) - created by Waldo San
+  Pixel Ink - created by Polyducks
+  Y's Concrete Jungle [default] - created by Yelta
+  Y's funky jam - created by Yelta
+  Y's Postapocalyptic Sunset - created by Yelta
